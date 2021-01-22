@@ -1,0 +1,1 @@
+The server (or master receiver, base station, ...) stays in a fixed location and serves many functions during testing and deployment like facilitating tracking and communication with the payload while a balloon is in flight. It's connected to the local wifi network (on the 2.4GHz band) for remote operations.
