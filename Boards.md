@@ -1,0 +1,1 @@
+This section describes the microcontrollers that operate all the sensor and communication modules used in the build.
