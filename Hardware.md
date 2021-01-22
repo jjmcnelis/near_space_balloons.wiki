@@ -1,0 +1,1 @@
+This section describes the hardware used in the build.
