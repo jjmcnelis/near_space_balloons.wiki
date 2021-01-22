@@ -1,0 +1,1 @@
+The master gateway/station/node -- whatever you call it, this part of the build stays in a fixed location (i.e. Jack's backyard) and serves a number functions during testing and deployment such as facilitating tracking and communication with the payload while a balloon is in flight. It may be connected to a wifi network on the 2.4GHz band for remote operation.
