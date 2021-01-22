@@ -1,0 +1,1 @@
+This section describes the modules that provide the interface to sensors and comms equipment used in the build.
